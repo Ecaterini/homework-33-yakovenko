@@ -4,22 +4,22 @@
 
 ## 📁 Структура проєкту
 
-.
-├─ assets/
-│ ├─ scss/
-│ │ ├─ \_variables.scss
-│ │ ├─ \_mixins-media-standard.scss
-│ │ ├─ \_common.scss
-│ │ ├─ \_header.scss
-│ │ ├─ \_inner.scss
-│ │ └─ style.scss # кореневий SCSS (імпортує всі partials)
-│ ├─ css/ # туди потрапляє зібраний CSS (_.css, _.min.css)
-│ └─ js/
-│ └─ main.js # логіка
-├─ index.html
-├─ gulpfile.js
-├─ package.json
-└─ .csscomb.json # правила форматування CSS/SCSS (CSSComb)
+- .
+- ├─ assets/
+- │ ├─ scss/
+- │ │ ├─ \_variables.scss
+- │ │ ├─ \_mixins-media-standard.scss
+- │ │ ├─ \_common.scss
+- │ │ ├─ \_header.scss
+- │ │ ├─ \_inner.scss
+- │ │ └─ style.scss # кореневий SCSS (імпортує всі partials)
+- │ ├─ css/ # туди потрапляє зібраний CSS (_.css, _.min.css)
+- │ └─ js/
+- │ └─ main.js # логіка
+- ├─ index.html
+- ├─ gulpfile.js
+- ├─ package.json
+- └─ .csscomb.json # правила форматування CSS/SCSS (CSSComb)
 
 ---
 
@@ -67,4 +67,4 @@
 
 ## 📎 Посилання на сторінку
 
-- ()
+- ( https://ecaterini.github.io/homework-33-yakovenko/)
