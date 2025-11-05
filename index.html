@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="uk">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="assets/css/style.css">
+</head>
+
+<body>
+    <header class="header">
+        <div class="container header__row">
+            <h1 class="header__title">Каталог жіночих сумочок</h1>
+
+            <!-- Кнопка меню справа -->
+            <div class="menu" data-menu>
+                <button class="menu__btn" type="button" aria-haspopup="true" aria-expanded="false"
+                    aria-controls="menu-list">
+                    Меню
+                    <span class="menu__chevron" aria-hidden="true">▾</span>
+                </button>
+
+                <!-- Випадаючий список товарів (просто текст) -->
+                <div class="menu__dropdown" id="menu-list" role="menu">
+                    <div class="menu__item" role="none">City Tote</div>
+                    <div class="menu__item" role="none">Mini Crossbody</div>
+                    <div class="menu__item" role="none">Classic Satchel</div>
+                    <div class="menu__item" role="none">Evening Clutch</div>
+                    <div class="menu__item" role="none">Bucket Bag</div>
+                    <div class="menu__item" role="none">Backpack Chic</div>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <main class="container">
+        <section class="bags" aria-label="Каталог сумочок">
+            <article class="bag-card">
+                <h2 class="bag-card__title">City Tote</h2>
+                <div class="bag-card__details">Вмістка шопер-сумка на щодень, формована шкіра та м’які ручки.</div>
+            </article>
+
+            <article class="bag-card">
+                <h2 class="bag-card__title">Mini Crossbody</h2>
+                <div class="bag-card__details">Компактна сумка через плече: телефон, документи, ключі — все
+                    необхідне з собою.</div>
+            </article>
+
+            <article class="bag-card">
+                <h2 class="bag-card__title">Classic Satchel</h2>
+                <div class="bag-card__details">Структурована форма, клапан на магнітах, знімний плечовий ремінь.
+                </div>
+            </article>
+
+            <article class="bag-card">
+                <h2 class="bag-card__title">Evening Clutch</h2>
+                <div class="bag-card__details">Лаконічний клатч для вечірніх виходів, всередині тонкий ланцюжок.
+                </div>
+            </article>
+
+            <article class="bag-card">
+                <h2 class="bag-card__title">Bucket Bag</h2>
+                <div class="bag-card__details">Форма-мішечок зі стягуючим шнурком, добре тримає форму, пасує під
+                    casual-образи.</div>
+            </article>
+
+            <article class="bag-card">
+                <h2 class="bag-card__title">Backpack Chic</h2>
+                <div class="bag-card__details">Елегантний міський рюкзак: відділення під планшет та прихована
+                    кишеня.</div>
+            </article>
+        </section>
+    </main>
+
+    <script src="assets/js/main.js" defer></script>
+</body>
+
+
+</html>

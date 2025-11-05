@@ -1,0 +1,112 @@
+@use "variables" as *;
+
+.header {
+  position: sticky;
+  z-index: 10;
+  top: 0;
+
+  border-bottom: 1px solid $border;
+  background: rgba(15,17,21,0.6);
+
+  backdrop-filter: saturate(140%) blur(10px);
+
+  &__title {
+    margin: 0;
+    padding: 16px 0;
+
+    letter-spacing: 0.2px;
+
+    font-size: clamp(20px, 3.8vw, 34px);
+    font-weight: 700;
+  }
+}
+.header__row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+
+  gap: 16px;
+}
+
+.menu {
+  position: relative;
+
+  &__btn {
+    display: inline-flex;
+    align-items: center;
+
+    padding: 10px 14px;
+
+    cursor: pointer;
+    transition: border-color 0.2s ease, transform 0.15s ease;
+
+    color: $text;
+    border: 1px solid $border;
+    border-radius: $radius;
+    background: rgba(255,255,255,0.06);
+
+    font-weight: 600;
+
+    gap: 6px;
+    &:hover {
+      border-color: rgba(156,214,123,0.35);
+    }
+    &:active {
+      transform: translateY(1px);
+    }
+  }
+
+  &__chevron {
+    display: inline-block;
+
+    transition: transform 0.2s ease;
+  }
+
+  &__dropdown {
+    position: absolute;
+    top: calc(100% + 8px);
+    right: 0;
+
+    min-width: 220px;
+    padding: 8px;
+
+    transition: opacity 0.18s ease, transform 0.18s ease;
+    transform: translateY(-6px);
+    pointer-events: none;
+
+    opacity: 0;
+    border: 1px solid $border;
+    border-radius: $radius;
+    background: rgba(20,24,32,0.9);
+    box-shadow: 0 12px 28px rgba(0,0,0,0.35);
+
+    backdrop-filter: blur(8px);
+  }
+
+  &.is-open {
+    .menu__dropdown {
+      transform: translateY(0);
+      pointer-events: auto;
+
+      opacity: 1;
+    }
+    .menu__chevron {
+      transform: rotate(180deg);
+    }
+  }
+
+  &__item {
+    padding: 10px 12px;
+
+    transition: background-color 0.15s ease;
+    white-space: nowrap;
+
+    color: $text;
+    border-radius: 10px;
+
+    font-size: 14px;
+    &:hover {
+      background: rgba(255,255,255,0.06);
+    }
+  }
+}

@@ -1,0 +1,12 @@
+@use "sass:map";
+$bp: (
+  sm: 480px,
+  md: 768px,
+  lg: 1024px
+);
+
+@mixin mq($key) {
+  @media (min-width: map.get($bp, $key)) {
+    @content;
+  }
+}

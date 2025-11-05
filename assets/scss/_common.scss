@@ -1,0 +1,51 @@
+@use "variables" as *;
+@use "mixins-media-standard" as *;
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+html,
+body {
+  height: 100%;
+}
+
+body {
+  margin: 0;
+
+  color: $text;
+  background: radial-gradient(1200px 600px at 10% -10%, #1a2030 0%, transparent 60%),
+  radial-gradient(800px 500px at 110% 0%, #18222c 0%, transparent 55%),
+  $bg;
+
+  font-family: $font-family;
+  line-height: 1.55;
+}
+
+.container {
+  width: min(100% - 32px, $container);
+
+  margin-inline: auto;
+}
+
+a {
+  text-decoration: none; 
+
+  color: $accent;
+}
+
+.bags {
+  display: grid;
+
+  gap: $gap;
+  grid-template-columns: 1fr;
+  @include mq(md) {
+    grid-template-columns: repeat(2, 1fr);
+  }
+  @include mq(lg) {
+    grid-template-columns: repeat(3, 1fr);
+  }
+  margin-block: clamp(16px, 2.5vw, 28px);
+}

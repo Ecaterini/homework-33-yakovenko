@@ -1,0 +1,83 @@
+@use "variables" as *;
+
+.bag-card {
+  padding: clamp(14px, 2.2vw, 20px);
+
+  transition: transform 0.18s ease, box-shadow 0.18s ease, border-color 0.18s ease;
+
+  border: 1px solid $border;
+  border-radius: $radius;
+  background: linear-gradient(180deg, rgba(255,255,255,0.03), rgba(255,255,255,0.02));
+  box-shadow: $shadow;
+
+  &:hover {
+    transform: translateY(-2px);
+
+    border-color: rgba(156,214,123,0.3);
+    box-shadow: 0 10px 30px rgba(20, 30, 40, 0.6);
+  }
+
+  &__title {
+    margin: 0 0 6px;
+
+    color: #ffffff;
+
+    font-size: clamp(16px, 2.4vw, 20px);
+    font-weight: 700;
+  }
+
+  &__desc {
+    margin: 0;
+
+    color: $muted;
+
+    font-size: 14px;
+  }
+}
+.bag-card {
+  padding: clamp(14px, 2.2vw, 20px);
+
+  cursor: pointer;
+  transition: border-color 0.3s ease, box-shadow 0.3s ease;
+
+  border: 1px solid $border;
+  border-radius: $radius;
+
+  &:hover {
+    border-color: rgba(156,214,123,0.3);
+  }
+
+  &__title {
+    margin: 0 0 6px;
+
+    color: #ffffff; 
+
+    font-size: clamp(16px, 2.4vw, 20px);
+    font-weight: 700;
+  }
+
+  &__details {
+    overflow: hidden;
+
+    max-height: 0;
+
+    transition: max-height 0.35s ease, opacity 0.35s ease, margin-top 0.35s ease;
+
+    opacity: 0;
+    color: $muted;
+
+    font-size: 14px;
+  }
+
+  &.is-open {
+    border-color: rgba(156,214,123,0.4);
+    box-shadow: 0 10px 24px rgba(0,0,0,0.35);
+
+    .bag-card__details {
+      max-height: 220px;
+      margin-top: 8px;
+
+      opacity: 1;
+    }
+  }
+}
